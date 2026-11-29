@@ -1,4 +1,8 @@
-# Productivity Garden: likelihood-free calibration
+# Project stock–flow models of scientific productivity
+
+Annual publication counts are observable; the projects that researchers initiate, work on, abandon, and eventually publish are not. This project investigates whether a latent stock of unfinished projects, subject to competing risks and finite effort, can reproduce observed patterns of scientific productivity. Five mechanistic hypotheses are calibrated using approximate Bayesian computation with sequential Monte Carlo (ABC-SMC).
+
+## Implementation
 
 This is a clean-slate Principled Data Processing project for the AARC Productivity Garden. The only observed process is annual harvest count, `H_it`. Garden membership, arrivals, abandonment, effort, soil, and capacity remain latent.
 
